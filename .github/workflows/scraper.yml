@@ -31,6 +31,19 @@ jobs:
           WP_BASE_URL:      ${{ secrets.WP_BASE_URL }}
           INTERNAL_BOT_KEY: ${{ secrets.INTERNAL_BOT_KEY }}
         run: python kw.py
+      - name: Persist CSV and publication tracker
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for file in jobs.csv posted_jobs.csv processed_jobs.csv; do
+            if [ -f "$file" ]; then git add -f "$file"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "Persist job CSV and tracker [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
       - name: Upload Excel output as artifact
         if: always()
         uses: actions/upload-artifact@v4
