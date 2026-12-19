@@ -1,4 +1,84 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+IT Officer - PMO,Full-time,Master's Degree,No Experience Required,الكويت,Administration & Operations,2026-03-12,2027-03-19,"Job description: Job Summary To support the Retail IT PMO in coordinating project-related financial, procurement, vendor management and administrative activities. The role will work closely with IT project teams, vendors, Finance, Accounts, Procurement, Master Data Management (MDM) and business stakeholders to ensure timely processing of activities, accurate tracking of budgets and expenditure, and adherence to established PMO processes. Job Responsibilities A. Vendor Management, Onboarding & PMO Administration.
+
+• Coordinate vendor creation and onboarding activities, including documentation collection and follow-up with vendors and MDM.
+
+• Coordinate vendor onboarding and support PMO governance activities such as timesheet tracking and follow-up.
+
+• Maintain vendor records and ensure timely completion of onboarding activities. B. Project Financial & Procurement Coordination
+
+• Coordinate IOand CWIPcreation against approved AFEs, along with PO creation and approval follow-ups.
+
+• Coordinate GRN, MRA and Invoice Request (IR) processing, following up with Finance, Accounts and relevant stakeholders for timely approvals and closure.
+
+• Track project budgets, expenditure and open POs in SAP, maintaining updated records and highlighting pending actions or discrepancies.
+
+• Prepare periodic financial and procurement status updates for PMO review. C. Contract Management
+
+• Maintain and update IT vendor contract records and supporting documentation in Ivanti.
+
+• Coordinate contract registration, amendments, renewals and approval follow-ups.
+
+• Monitor contract expiry dates and proactively follow up with relevant stakeholders to ensure timely renewals. D. Reporting & Administrative Support
+
+• Maintain accurate project-related financial, vendor and procurement trackers and documentation.
+
+• Prepare periodic reports and status updates on pending activities, approvals, budgets and expenditure.
+
+• Provide administrative and coordination support to the PMO Manager and Project Management team as required. E. Project & PMO Coordination
+
+• Coordinate project activities across the Retail IT portfolio.
+
+• Support project planning, timelines, resource coordination and progress tracking.
+
+• Follow up with project teams on assigned activities, tasks and deliverables.
+
+• Work closely with IT delivery teams to ensure projects progress as planned.
+
+• Coordinate with internal IT departments and business stakeholders to facilitate project execution.
+
+• Maintain project documentation, status reports and action trackers. Candidate Requirements Education
+
+• Bachelors Degree in Science, Computers, Business etc Relevant Experience
+
+• 0–4 years of experience in IT project coordination, PMO support, project administration or a similar role.
+
+• Exposure to SAP, procurement processes, vendor management and financial administration would be preferred. Skills
+
+• Good organizational, coordination and administrative skills.
+
+• Ability to manage multiple priorities and drive timely closure of activities.
+
+• Strong stakeholder management and interpersonal skills.
+
+• Understanding of procurement, vendor onboarding and financial administration processes.
+
+• Working knowledge of SAP and MS Office, particularly Excel.
+
+• Familiarity with contract management tools such as Ivanti would be an advantage.
+
+• Strong attention to detail, accuracy and documentation skills.
+
+• Effective written and verbal communication skills.
+
+• Fluent in English",http://www.alghanim.com/careers,https://kw.linkedin.com/company/alghanim-industries,Alghanim Industries,http://www.alghanim.com/about-us/who-we-are/Alghanim/media/assets/images/brands/partner-logo-11.jpg?ext=.jpg,Finance & Banking,,,http://www.alghanim.com,3 Regions Operations in Middle East,"Founded at the turn of the century, Alghanim Industries is one of the region’s largest, privately-owned multi-national companies. We are proud to employ over 15,000 people in 30 businesses across 40 countries in the Middle East & North Africa, Turkey, and emerging Asia.
+
+We’re an established, successful commercial enterprise, building and growing our own brands and managing global partnerships. We’re market leaders in almost every sector we operate in, including retail and consumer electronics, food and beverage, automotive sales and services, engineering and maintenance, insulation, pre-engineered steel building, logistics and warehousing solutions, fast-moving consumer goods, office automation, advertising, insurance, consumer credit, and travel.
+
+More importantly, we’re a people business. We’re committed to developing customer-centric, empowered, and engaged teams and enabling them to do their best. We’re always looking for new talent to join our ever-growing family – men and women at every stage of their career journey who want to share their knowledge, skills, and experience.
+
+Do you want to find out how far your potential can take you when you work with a team of collaborative, supportive colleagues, at a company that cares as much about your professional development as you do? We believe we have what you're looking for.
+
+-------------------------
+
+Fraud Notification
+
+In order to protect the safety and security of our applicants, we advise that you watch out for possible fraudulent attempts by individuals and entities using the name of Alghanim Industries and our businesses. Please note that we would never ask for any payment as part of a recruitment process. 
+
+To submit your CV by email to the Alghanim Industries HR team, please contact us at talent@alghanim.com, or through approved recruitment agencies.
+
+If you suspect that you have encountered a fraudulent attempt in our name, please reach out to compliance@alghanim.com for verification.
+Phone: +965 24962000",https://kw.linkedin.com/jobs/view/it-officer-pmo-at-alghanim-industries-4503208038,2027-03-19,
 Developer BI & ETL,Full-time,Master's Degree,3 - 5 Years,العاصمة Sharq الكويت,Information Technology,2026-12-15,2027-03-19,"Job Purpose This section summarizes the primary purpose of your job, the major overall responsibilities. Responsible for designing, developing, and maintaining data warehouse solutions and ETL/ELT pipelines, ensuring data accuracy, integration, and availability to support business intelligence, reporting, and informed decision-making. Key Roles and Responsibilities This section describes the primary duties and responsibilities to give an accurate, complete picture of the job. Data Warehouse Design & Development Design and develop dimensional and/or normalized data models (e. g., star/snowflake) to support enterprise reporting and analytics. Implement and maintain DWH layers (staging, integration/core, and presentation/marts). Establish and maintain data standards (naming conventions, keys, reference/master data alignment). ETL/ELT Development (Data Pipelines)Build and maintain ETL/ELT pipelines to ingest data from multiple sources (ERP, operational systems, flat files, APIs). Develop reusable transformations using SQL and ETL tools to standardize business logic and KPIs. Schedule, monitor, and optimize jobs for reliability and performance (incremental loads, CDC where applicable). Data Quality, Controls, and Governance Support Implement automated data quality checks (completeness, validity, duplicates, reconciliations). Perform root cause analysis for data issues and work with business/IT stakeholders to resolve upstream causes. Document data lineage, mapping specifications, and transformations to support auditability and trust. Support data governance practices (certified datasets, definitions, and KPI alignment). Communications and Working Relations Key Internal Contacts All Business Divisions & Departments of AAW. Key External Contacts Computer Hardware/Software Vendors. Service Providers. Job Requirements Educational Qualification and Experience Bachelor’s degree in Computer Science, Information Systems, Data Engineering, or equivalent practical experience. 3 – 6 years of hands-on experience in ETL/ELT and data warehousing. Strong SQL (advanced queries, performance tuning). Proven experience designing and implementing DWH data models. Experience integrating ERP/data (e. g., Oracle JDE or similar ERP) is highly desirable. Working knowledge of data quality frameworks and reconciliation methods. Language Skills Good command in English and Arabic.",http://www.aaw.com,https://kw.linkedin.com/company/aawalmutawa,Ali Abdulwahab Al Mutawa Commercial Co.,https://media.licdn.com/dms/image/v2/D4D0BAQErku3h6QSVFw/company-logo_200_200/B4DZVWhD7JG8AI-/0/1740913263554?e=2147483647&v=beta&t=MPtUMUnCAj_Tdk_Xm_STQlhx8yLkVAs5US5TZ3gVVJM,,,,http://www.aaw.com,,"Ali Abdulwahab Al Mutawa Commercial Co. (AAW) is one of Kuwait’s largest trading and commercial companies, operating across nine diverse business sectors. AAW distributes over 200 global brands in Kuwait’s growing wholesale, retail, and consumer markets, including world-class brands like Procter & Gamble, Clorox, Roche, Nuxe, Bioderma, Nolte Group, La Cornue, Bosch, Joe & The Juice, The Athlete’s Foot, Intersport, Nike, and many others.
  
 AAW's expanding business lines include Consumer Goods, Pharmaceuticals, Retail, Food & Beverage, Travel & Insurance, and Real Estate. The company is a leading wholesale and retail distributor of pharmaceutical and medical products, partnering with renowned principals like Pfizer and Novo Nordisk through Cura Health Trading and Contracting, a subsidiary listed on the Kuwait Stock Exchange.
